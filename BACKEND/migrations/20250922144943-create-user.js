@@ -1,5 +1,5 @@
 'use strict';
-/** @type {import('sequelize-cli').Migration} */
+
 
   async function up(queryInterface, Sequelize) {
     await queryInterface.createTable('Users', {
@@ -9,11 +9,11 @@
         type: Sequelize.INTEGER
       },
       firsname: {
-        type: Sequelize.STRING,
+        type: Sequelize.STRING(50),
         allowNull: false
       },
       lastname: {
-        type: Sequelize.STRING,
+        type: Sequelize.STRING(50),
         allowNull: false
       },
       birthdate: {
@@ -21,25 +21,25 @@
         allowNull: false
       },
       gender: {
-        type: Sequelize.STRING,
+        type: Sequelize.CHAR(1),
         allowNull: false
       },
       role: {
-        type: Sequelize.STRING,
+        type: Sequelize.CHAR(1),
         allowNull: false
       },
       phone: {
-        type: Sequelize.STRING,
+        type: Sequelize.CHAR(9),
         allowNull: false,
         unique: true
       },
       email: {
-        type: Sequelize.STRING,
+        type: Sequelize.STRING(100),
         allowNull: false,
         unique: true
       },
       password: {
-        type: Sequelize.STRING,
+        type: Sequelize.STRING(60),
         allowNull: false
       },
       createdAt: {
