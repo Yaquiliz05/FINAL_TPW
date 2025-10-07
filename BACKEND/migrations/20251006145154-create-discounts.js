@@ -3,7 +3,7 @@
 
   async function up(queryInterface, Sequelize) {
     await queryInterface.createTable('Discounts', {
-      id: {
+      idDiscount: {
         allowNull: false,
         autoIncrement: true,
         primaryKey: true,
@@ -13,16 +13,20 @@
         type: Sequelize.INTEGER
       },
       code: {
-        type: Sequelize.STRING(50)
+        type: Sequelize.STRING(50),
+        allowNull: false
       },
       description: {
-        type: Sequelize.STRING(200)
+        type: Sequelize.STRING(200),
+        allowNull: false
       },
       type: {
-        type: Sequelize.STRING(50)
+        type: Sequelize.STRING(50),
+        allowNull: false
       },
       total: {
-        type: Sequelize.FLOAT(10, 2)
+        type: Sequelize.FLOAT(10, 2),
+        allowNull: false
       },
       createdAt: {
         allowNull: false,
