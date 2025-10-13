@@ -5,6 +5,9 @@ import { administradoresRouter } from './routes/admitradoresRouter.js'
 import { vendedoresRouter } from './routes/VendedoresRouter.js'
 import { usersRouter } from './routes/clientesRouter.js'
 import { authRouter } from './routes/authRouter.js'
+import { motosRouter } from './routes/motosRouter.js'
+import { pedidosRouter } from './routes/pedidosRouter.js'
+import { descuentosRouter } from './routes/descuentoRouter.js'
 
 
 const server = express()
@@ -20,6 +23,9 @@ server.use ('/administradores', administradoresRouter)
 server.use ('/vendedores', vendedoresRouter)
 server.use ('/user', usersRouter)
 server.use ('/', authRouter)
+server.use ('/motos', motosRouter)
+server.use ('/pedidos', pedidosRouter)
+server.use ('/descuentos', descuentosRouter)
 
 //Rutas
 
