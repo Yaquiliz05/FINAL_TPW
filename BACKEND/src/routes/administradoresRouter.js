@@ -5,6 +5,7 @@ const administradoresRouter = Router()
 administradoresRouter.get('/', (req, res) => {
    const search = req.query.search
    if(search){
+    console.log('hola')
    return res.json(`Buscando administrador con '${search}' `)
    }
     return res.json('Listando todos los administradores...')
