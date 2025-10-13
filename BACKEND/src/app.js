@@ -1,13 +1,13 @@
 import express from 'express'
 import { globalMiddlewares } from './middlewares/globalMiddlewares.js'
 import { dotenvConfig } from './config/dotenvConfig.js'
-import { administradoresRouter } from './routes/admitradoresRouter.js'
 import { vendedoresRouter } from './routes/VendedoresRouter.js'
 import { usersRouter } from './routes/clientesRouter.js'
 import { authRouter } from './routes/authRouter.js'
 import { motosRouter } from './routes/motosRouter.js'
 import { pedidosRouter } from './routes/pedidosRouter.js'
 import { descuentosRouter } from './routes/descuentoRouter.js'
+import { administradoresRouter } from './routes/administradoresRouter.js'
 
 
 const server = express()
